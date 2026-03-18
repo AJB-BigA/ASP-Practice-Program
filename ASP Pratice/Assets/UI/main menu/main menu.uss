@@ -1,0 +1,78 @@
+:root {
+}
+
+.panel {
+    background-color: rgb(0, 10, 255);
+    border-left-color: rgb(255, 55, 189);
+    border-right-color: rgb(255, 55, 189);
+    border-top-color: rgb(255, 55, 189);
+    border-bottom-color: rgb(255, 55, 189);
+    border-top-width: 5px;
+    border-right-width: 5px;
+    border-bottom-width: 5px;
+    border-left-width: 5px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.menu {
+    align-items: center;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+.unity-button {
+    justify-content: flex-start;
+    align-self: auto;
+    background-color: rgb(71, 219, 49);
+    max-height: 5000px;
+    align-items: auto;
+    top: auto;
+    align-content: auto;
+    padding-top: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    border-left-color: rgb(197, 187, 40);
+    border-right-color: rgb(197, 187, 40);
+    border-top-color: rgb(197, 187, 40);
+    border-bottom-color: rgb(197, 187, 40);
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.unity-button:hover {
+    background-color: rgb(219, 20, 28);
+    scale: 1.2 1.2;
+    translate: 0% 0%;
+    transform-origin: center;
+    -unity-background-image-tint-color: rgb(114, 57, 156);
+    -unity-font-definition: url("project://database/Library/unity%20default%20resources?fileID=10102&guid=0000000000000000e000000000000000&type=0#LegacyRuntime");
+    -unity-font-style: bold-and-italic;
+    font-size: 17px;
+    -unity-text-align: middle-center;
+    -unity-text-outline-color: rgb(34, 35, 219);
+    color: rgb(255, 255, 255);
+}

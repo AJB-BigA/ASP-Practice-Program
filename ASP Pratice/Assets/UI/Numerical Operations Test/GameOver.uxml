@@ -1,0 +1,17 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Numerical%20Operations%20Test/game-1.uss?fileID=7433441132597879392&amp;guid=a22bf974b251a2f4599b42e7b8977c17&amp;type=3#game-1"/>
+    <ui:VisualElement name="Game1" class="game1" style="flex-grow: 1; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255);">
+        <ui:VisualElement name="VisualElement" style="flex-grow: 1;">
+            <ui:VisualElement name="GameHeader" class="Header" style="flex-grow: 2; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; width: 100%; flex-direction: row; flex-wrap: nowrap;">
+                <ui:Label text="Numerical Operations Test" name="GameLabel" triple-click-selects-line="false" class="GameLabelClass" style="align-self: center; -unity-text-align: upper-center; flex-grow: 1; width: 30%; max-width: none; flex-direction: column; justify-content: flex-start; align-items: auto;"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-grow: 1; white-space: pre; text-overflow: clip; -unity-text-align: upper-center; flex-direction: row; flex-wrap: nowrap; max-height: 20%; align-self: center;">
+                <ui:Button text="Main Menu&#10;" name="mainMenuButton" class="bigbeautfulbutton unity-button" style="width: auto;"/>
+                <ui:Label text="Label" name="results" class="answers" style="font-size: 20px; color: rgb(255, 255, 255); -unity-font-style: bold; margin-top: 19px; width: 30%; justify-content: flex-start; align-content: center; align-self: flex-start;"/>
+                <ui:Button text="Play Again&#10;" name="retryButton" class="bigbeautfulbutton" style="height: auto; width: auto;"/>
+            </ui:VisualElement>
+            <ui:Label text="Wrong Answers" class="answers" style="color: rgb(255, 255, 255); font-size: 20px; -unity-font-style: bold; margin-top: 20px;"/>
+            <ui:ListView name="wrongAnswers" style="color: rgb(255, 255, 255); font-size: 15px; -unity-font-style: italic;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

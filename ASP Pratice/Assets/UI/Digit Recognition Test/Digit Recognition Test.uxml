@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Numerical%20Operations%20Test/game-1.uss?fileID=7433441132597879392&amp;guid=a22bf974b251a2f4599b42e7b8977c17&amp;type=3#game-1"/>
+    <ui:VisualElement name="Game1" class="game1" style="flex-grow: 1; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255);">
+        <ui:VisualElement name="GameHeader" class="Header" style="flex-grow: 2; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; width: 100%; flex-direction: row; flex-wrap: nowrap;">
+            <ui:Label text="Questions Left&#10;&#10;" name="remaining" class="GameLabelClass" style="flex-wrap: nowrap; flex-direction: column; align-self: flex-start; max-height: 100%; -unity-text-align: upper-center; flex-grow: 0;"/>
+            <ui:Label text="Digit Recognition Test" name="GameLabel" triple-click-selects-line="false" class="GameLabelClass" style="align-self: center; -unity-text-align: middle-center; flex-grow: 1; width: 30%; max-width: 60%; white-space: pre; margin-left: 0;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="MiddleBox" style="flex-grow: 1; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-top-left-radius: 3px; border-top-right-radius: 0;">
+            <ui:VisualElement name="VisualElement" class="middleBar" style="flex-grow: 1; align-items: center; justify-content: space-between; align-self: center;">
+                <ui:Label text="GAME 1&#10;" name="Question" style="height: 40px; color: rgb(255, 255, 255); width: 69px; -unity-text-align: upper-center; top: 20%; font-size: 20px; -unity-font-style: bold;"/>
+            </ui:VisualElement>
+            <ui:TextField label="Your Answer&#10;" placeholder-text="filler text" multiline="true" name="newAnswers" class="answers" style="border-left-color: rgb(243, 243, 243); border-right-color: rgb(243, 243, 243); border-top-color: rgb(243, 243, 243); border-bottom-color: rgb(243, 243, 243); border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px; border-top-left-radius: 2px; border-top-right-radius: 2px; border-bottom-right-radius: 2px; border-bottom-left-radius: 2px; color: rgb(240, 240, 240); height: auto; max-height: 30%; min-width: auto; width: 30%; text-shadow: 0 0 0 rgb(253, 49, 49); -unity-text-outline-color: rgb(0, 255, 54); background-color: rgba(0, 0, 0, 0);"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

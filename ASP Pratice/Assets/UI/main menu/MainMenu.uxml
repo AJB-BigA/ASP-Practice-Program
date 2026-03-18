@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/main%20menu/main%20menu.uss?fileID=7433441132597879392&amp;guid=378c31b271b352449a287b547068e533&amp;type=3#main menu"/>
+    <ui:VisualElement name="Panel" class="panel" style="flex-grow: 1; border-right-width: 5px;">
+        <ui:VisualElement name="Container" class="menu" style="flex-grow: 1; display: flex; width: 30%; height: auto; justify-content: flex-start; align-self: center; min-width: auto; min-height: auto; max-width: none; max-height: 80%; align-content: auto; align-items: center; position: relative; left: 0%; right: 0%; top: 10%; bottom: 10px; background-color: rgba(28, 182, 192, 0.45);">
+            <ui:Button text="Numerical Operations Test" name="nextMenu"/>
+            <ui:Button text="Play Game 2" name="secondButton"/>
+            <ui:Button text="Play Game 3"/>
+            <ui:Button text="Play Game 5"/>
+            <ui:Button text="Play Game 4"/>
+            <ui:Button text="Play Game 6"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -8,7 +8,7 @@ public class SplineCameraFollower : MonoBehaviour
     [SerializeField] SplineContainer splineContainer;
 
     [Header("Movement")]
-    [SerializeField] float speed = 2f;
+    [SerializeField] Movement player;
     [SerializeField] bool loop = true;
 
     [Header("Offset")]
@@ -18,16 +18,22 @@ public class SplineCameraFollower : MonoBehaviour
 
     float _t;   // normalised position along spline [0, 1]
 
+    void Start()
+    {
+        if (player == null)
+            player = FindAnyObjectByType<Movement>();
+    }
+
     void Update()
     {
-        if (splineContainer == null) return;
+        if (splineContainer == null || player == null) return;
 
         var spline = splineContainer.Spline;
         float length = spline.GetLength();
         if (length <= 0f) return;
 
         // Advance t by world-space speed
-        float tDelta = speed / length * Time.deltaTime;
+        float tDelta = player.speed / length * Time.deltaTime;
         _t += tDelta;
 
         if (loop)

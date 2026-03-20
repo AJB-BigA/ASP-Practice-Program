@@ -43,7 +43,6 @@ public class ChangeColour : MonoBehaviour
     }
     else
     {
-        Debug.Log(timer);
         timer = 0.1f; // Reset countdown
     }
 }
@@ -55,12 +54,10 @@ IEnumerator ChangeBack()
     while (timer < 5f)
     {
         timer += Time.deltaTime;
-        Debug.Log(timer);
         yield return null;
     }
     GetComponent<MeshRenderer>().material = White;
     timer = 0;
     timerRunning = false;
 }
-    
 }

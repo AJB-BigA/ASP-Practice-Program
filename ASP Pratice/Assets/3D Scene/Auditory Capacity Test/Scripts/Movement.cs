@@ -12,6 +12,7 @@ public class Movement : MonoBehaviour
     public int speed = 0;
 
     Rigidbody rb;
+
     void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
@@ -19,7 +20,7 @@ public class Movement : MonoBehaviour
         rb = GetComponent<Rigidbody>();
     }
 
-    void Update()
+    void FixedUpdate()
     {
 
         // Mouse controls up/down/left/right
